@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --brand: #5426aa;
+  --brand-strong: #6f42e6;
+  --bg: #0b0914;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #f8fafc;
+}
+
+::selection {
+  background: rgba(84, 38, 170, 0.35);
+}
